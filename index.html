@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taskly | Mi organizador</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h1>✦ Taskly</h1>
+
+      <nav>
+        <a href="#" class="active">Inicio</a>
+        <a href="#">Mis tareas</a>
+        <p id="empty-message"></p>
+        <a href="#">Completadas</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+
+      <header>
+        <h2>Holis! Bienvenido a mi primera página 👋</h2>
+        <p>Organizá tu día, una tarea a la vez.</p>
+      </header>
+
+      <div class="tasks-header">
+  <h3>Mis tareas</h3>
+  <span id="pending-count">0 pendientes</span>
+</div>
+
+        <form id="task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="¿Qué tarea agregamos?"
+          >
+          <button type="submit">Agregar</button>
+        </form>
+
+        <ul id="task-list"></ul>
+      </section>
+
+    </main>
+
+  </div>
+  <div id="celebration-modal" class="celebration-modal">
+  <div class="celebration-card">
+    <h2>🎉 ¡Felicitaciones!</h2>
+
+    <p>¡Pudiste lograr todas tus tareas!</p>
+
+    <p>Descansá, te lo merecés &lt;3</p>
+
+    <button id="close-modal">¡Gracias! 💜</button>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif; 
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background-color: white;
+  width: 100%;
+  max-width: 1000px;
+  padding: 50px;
+  border-radius: 0px;
+  box-shadow: 0 0px 0px rgba(0, 0, 0, 0.08);
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #f0edff;
+  padding: 30px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #55516b;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+h1 {
+  color: #252536;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+p {
+  color: #888;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  min-width: 0;
+}
+
+button {
+  background-color: #718b78;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #52685a;
+}
+
+#task-list {
+  list-style: none;
+  margin-top: 25px;
+}
+
+#task-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+#task-list span {
+  flex: 1;
+}
+
+#task-list .completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+#task-list button {
+  padding: 7px 11px;
+}
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.tasks-header h3 {
+  color: #252536;
+  font-size: 22px;
+}
+
+#pending-count {
+  background-color: #f0edff;
+  color: #7964bd;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+.celebration-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(37, 37, 54, 0.45);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.celebration-modal.show {
+  display: flex;
+}
+
+.celebration-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.celebration-card h2 {
+  color: #7964bd;
+  margin-bottom: 20px;
+}
+
+.celebration-card p {
+  color: #77718a;
+  margin-bottom: 12px;
+}
+
+.celebration-card button {
+  margin-top: 15px;
+  background-color: #7964bd;
+}
